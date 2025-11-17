@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="https://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:news="https://www.google.com/schemas/sitemap-news/0.9">
+
+  <!-- 1. Lula reforça educação com 6,7 mil cargos e 8,6 mil vagas no ensino federal -->
+  <url>
+    <loc>https://www.esquerdadofuturo.com.br/2025/11/lula-vai-criar-novos-cargos-e-vagas-na-educacao.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Esquerda do Futuro</news:name>
+        <news:language>pt-BR</news:language>
+      </news:publication>
+      <news:publication_date>2025-11-17T10:00:00-03:00</news:publication_date>
+      <news:title>Lula reforça educação com 6,7 mil cargos e 8,6 mil vagas no ensino federal</news:title>
+    </news:news>
+  </url>
+
+  <!-- 2. STF torna Eduardo Bolsonaro réu após articulação nos EUA -->
+  <url>
+    <loc>https://www.esquerdadofuturo.com.br/2025/11/stf-torna-eduardo-bolsonaro-reu-apos-articulacao-nos-eua.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Esquerda do Futuro</news:name>
+        <news:language>pt-BR</news:language>
+      </news:publication>
+      <news:publication_date>2025-11-16T10:00:00-03:00</news:publication_date>
+      <news:title>STF torna Eduardo Bolsonaro réu após articulação nos EUA</news:title>
+    </news:news>
+  </url>
+
+  <!-- 3. Belém reúne 70 mil pessoas na marcha pelo clima -->
+  <url>
+    <loc>https://www.esquerdadofuturo.com.br/2025/11/belem-reune-70-mil-na-marcha-pelo-clima.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Esquerda do Futuro</news:name>
+        <news:language>pt-BR</news:language>
+      </news:publication>
+      <news:publication_date>2025-11-16T11:00:00-03:00</news:publication_date>
+      <news:title>Belém reúne 70 mil pessoas na marcha pelo clima</news:title>
+    </news:news>
+  </url>
+
+</urlset>
